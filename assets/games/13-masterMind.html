@@ -191,8 +191,8 @@
         <div class="game-board" id="gameBoard"></div>
         <button class="enter-btn" id="enterBtn" onclick="submitGuess()" disabled>ENVIAR</button>
         <div class="counters">
-            <div class="counter wins" id="winsCounter">0 aciertos de 16</div>
-            <div class="counter losses" id="lossesCounter">0 fallos de 8</div>
+            <div class="counter wins" id="winsCounter">0 aciertos de 9</div>
+            <div class="counter losses" id="lossesCounter">0 fallos de 4</div>
         </div>
     </div>
 
@@ -451,14 +451,14 @@
                 }
 
                 setTimeout(() => {
-                    if (wins >= 16) {
+                    if (wins >= 9) {
                         playVictoria();
                         setTimeout(() => {
                             alert('Ganaste 🏆');
                             resetCounters();
                             newGame();
                         }, 2500);
-                    } else if (losses >= 8) {
+                    } else if (losses >= 4) {
                         alert('Perdiste');
                         resetCounters();
                         newGame();
@@ -481,8 +481,8 @@
         }
 
         function updateCounters() {
-            document.getElementById('winsCounter').textContent = `${wins} aciertos de 16`;
-            document.getElementById('lossesCounter').textContent = `${losses} fallos de 8`;
+            document.getElementById('winsCounter').textContent = `${wins} aciertos de 9`;
+            document.getElementById('lossesCounter').textContent = `${losses} fallos de 4`;
         }
 
         function resetCounters() {

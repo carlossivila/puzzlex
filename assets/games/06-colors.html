@@ -203,7 +203,7 @@ p {
 <div class="color-option" style="background-color: yellow;" onclick="selectColor('yellow')"></div>
 </div>
 
-<div class="counter" id="counter">0 de 15 aciertos</div>
+<div class="counter" id="counter">0 de 9 aciertos</div>
 
 <div class="message" id="message"></div>
 
@@ -237,7 +237,7 @@ p {
     let fixedCells = Array(4).fill().map(() => Array(4).fill(false));
     let solution = Array(4).fill().map(() => Array(4).fill(null));
     let correctPuzzles = 0;
-    const totalPuzzles = 15;
+    const totalPuzzles = 9;
     let audioCtx = null;
 
     function initAudio() {
