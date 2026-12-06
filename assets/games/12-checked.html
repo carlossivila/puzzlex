@@ -127,7 +127,7 @@ color: red;
 
 <p style="text-align: left; color: white; font-size: 16px; margin-left: 10px;">Encuentra un camino (un orden) del 1 al 9</p>
 
-<div class="contador" id="contador">0 aciertos de 5 </div>
+<div class="contador" id="contador">0 aciertos de 3 </div>
 
 <script>
 let aciertos = 0;
@@ -232,7 +232,7 @@ const mostrarSolucion = () => {
 };
 
 const actualizarContador = () => {
-    document.getElementById('contador').textContent = `${aciertos} aciertos de 5 `;
+    document.getElementById('contador').textContent = `${aciertos} aciertos de 3 `;
 };
 
 const iniciarJuego = () => {
@@ -270,7 +270,7 @@ const iniciarJuego = () => {
                    setTimeout(() => {
                    playgood();
         
-            if (aciertos >= 5) {
+            if (aciertos >= 3) {
                    playwin();
                    setTimeout(() => {
                    alert('Ganaste 🏆');
