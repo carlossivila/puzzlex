@@ -18,6 +18,7 @@
             padding: 10px;
             gap: 10px;
             color: lime;
+            overflow-x: hidden;
         }
 
         h3 {
@@ -138,8 +139,12 @@
 
         .controls {
             display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 8px;
-        }
+            max-width: 100%;
+            box-sizing: border-box;
+             }
 
         .btn {
             font-size: 15px;

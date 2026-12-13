@@ -16,6 +16,7 @@
             background: #111;
             font-family: Arial, sans-serif;
             color: lime;
+            overflow-x: hidden;
         }
 
         #app {
@@ -59,12 +60,18 @@
 
         .boxes {
             display: flex;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
             margin: 1rem auto;
             position: relative;
             width: fit-content;
-            justify-content: center;
-        }
+
+
+        max-width: 100vw;
+        justify-content: center;
+        overflow-x: auto;
+        padding: 0 4px;
+        box-sizing: border-box;
+             }
 
 
         .box {
@@ -166,7 +173,7 @@
 </head>
 <body>
 
-<h2 style="color: lime; font-wieight: bold;">PuzzleX - BallSort</a></h2>
+<h2 style="color: lime; font-weight: bold;">PuzzleX - BallSort</h2>
 
 <div id="app">
     <div class="boxes">

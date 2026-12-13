@@ -20,7 +20,8 @@
             align-items: flex-start;
             min-height: 100vh;
             overflow-x: hidden;
-        }
+            overflow-y: auto;
+         }
 
        h3 {
        color: lime; 
@@ -43,7 +44,12 @@
             gap: 1px;
             margin-bottom: 12px;
             min-height: 60px;
-        }
+            max-height: 130px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            box-sizing: border-box;
+            width: 100%;
+          }
 
         .letter-cell {
             width: 23px;
@@ -59,6 +65,7 @@
             transition: all 0.3s;
             box-shadow: 0 0 10px #00ffff;
             color: #00ffff;
+            touch-action: manipulation;
         }
 
         .letter-cell:hover {
