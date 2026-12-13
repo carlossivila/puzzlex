@@ -51,6 +51,7 @@ body {
     -webkit-overflow-scrolling: touch;
     box-sizing: border-box;
     width: 100%;
+touch-action: pan-y;
 }
 
         .letter-cell {
@@ -89,6 +90,7 @@ body {
             box-shadow: 0 0 10px #ffff00;
             color: #ffff00;
             cursor: default;
+touch-action: manipulation;
         }
 
         .letter-cell.vowel:hover {
@@ -121,7 +123,7 @@ body {
 <body>
 
 <div class="container">
-<h3>PuzzleX - Anangram</h3>
+<h3>PuzzleX - Anagram</h3>
 <div class="word-container" id="wordContainer"></div>
 <div class="counter" id="counter">0 de 99</div>
 </div>
