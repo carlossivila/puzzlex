@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PuzzleX - Anagram</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+html, body {
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+}
 
-        body {
-            font-family: 'Courier New', monospace;
-            background: #0a0a0a;
-            color: #fff;
-            display: flex;
-            justify-content: flex-start;
-            align-items: flex-start;
-            min-height: 100vh;
-            overflow-x: hidden;
-            overflow-y: auto;
-         }
+body {
+    font-family: 'Courier New', monospace;
+    background: #0a0a0a;
+    color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-height: 100vh;
+    overflow-y: auto;
+}
 
        h3 {
        color: lime; 
@@ -37,19 +37,21 @@
             width: 100%;
         }
 
-        .word-container {
-            display: flex;
-            justify-content: flex-start;
-            flex-wrap: wrap;
-            gap: 1px;
-            margin-bottom: 12px;
-            min-height: 60px;
-            max-height: 130px;
-            overflow-y: auto;
-            overflow-x: hidden;
-            box-sizing: border-box;
-            width: 100%;
-          }
+.word-container {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 1px;
+    margin-bottom: 12px;
+    min-height: 60px;
+    max-height: 130px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+    width: 100%;
+}
 
         .letter-cell {
             width: 23px;
